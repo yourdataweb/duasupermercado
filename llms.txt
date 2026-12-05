@@ -1,6 +1,6 @@
 # DUA SUPERMERCADO
 
-> Supermercat a Rambla de l'Exposició, 45, Vilanova i la Geltrú. DUA SUPERMERCADO, amb atenció directa i telèfon de contacte.
+> Supermercat a Rambla de l'Exposició, 45, , Vilanova i la Geltrú. DUA SUPERMERCADO, amb atenció directa i telèfon de contacte.
 
 Supermercat · Vilanova i la Geltrú.
 
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://duasupermercado.vilanovailageltru.info/) — default
-- [Español](https://duasupermercado.vilanovailageltru.info/es/)
-- [English](https://duasupermercado.vilanovailageltru.info/en/)
+- [Català](https://dua-supermercado.vilanovailageltru.info/) — default
+- [Español](https://dua-supermercado.vilanovailageltru.info/es/)
+- [English](https://dua-supermercado.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://duasupermercado.vilanovailageltru.info
-- Sitemap: https://duasupermercado.vilanovailageltru.info/sitemap.xml
+- Home: https://dua-supermercado.vilanovailageltru.info
+- Sitemap: https://dua-supermercado.vilanovailageltru.info/sitemap.xml
